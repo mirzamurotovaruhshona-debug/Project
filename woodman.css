@@ -1,0 +1,48 @@
+ h1{
+ color:white;
+ background-color:blue;
+ width: 200px;
+ height: 80px;  
+ text-align: center;
+ margin:25px auto;
+ border-radius: 8px;; 
+ }
+ .ww1{
+  background-color: black;
+  width: 700px;
+  height: 1200px;
+  border-radius: 10px;
+  margin:25px auto;
+ }
+.ww2{
+    width: 300px;
+    height: 300px;
+    background-color: red;
+    border:6px solid greenyellow;
+    border-radius: 300px;
+    margin: 25px  auto;
+}
+
+.ww3{
+      width: 300px;
+    height: 300px;
+    background-color: yellow;
+    border:6px solid greenyellow;
+    border-radius: 300px;
+    margin: 25px  auto;
+}
+.ww4{
+    width: 300px;
+    height: 300px;
+    background-color: green;
+    border:6px solid greenyellow;
+    border-radius: 300px;
+    margin:25px auto;
+}
+
+
+
+
+
+
+
